@@ -4,7 +4,7 @@
 
 ## C 语言实现
 
-`dijkstra.c` 是一个用 C11 写成的 Dijkstra 单源最短路径实现：
+`Dijkstra/Dijkstra.cpp` 是一个用 C11 写成的 Dijkstra 单源最短路径实现：
 
 - **邻接表**存图，适合稀疏图；
 - **二叉最小堆**优化，每次取出当前距离最小的未确定节点；
@@ -16,7 +16,7 @@
 ### 编译与运行
 
 ```bash
-gcc -std=c11 -Wall -Wextra -O2 dijkstra.c -o dijkstra
+gcc -x c -std=c11 -Wall -Wextra -O2 Dijkstra/Dijkstra.cpp -o dijkstra
 ./dijkstra
 ```
 
